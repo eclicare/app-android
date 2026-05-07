@@ -1,0 +1,211 @@
+<resources>
+<string name="app_name">Eclicare2</string>
+<string name="btn_nfc">NFC</string>
+<string name="btn_imagen">Image</string>
+    <string name="btn_imagen_preconfig">Preconfig Image</string>
+    <string name="btn_video">Video</string>
+<string name="btn_ultimos_registros">Recent Records</string>
+
+<string name="nfc_actions_title">NFC Actions</string>
+<string name="read">Read</string>
+<string name="read_ndef">Read NDEF</string>
+<string name="write">Write</string>
+<string name="write_ndef">Write NDEF</string>
+
+<string name="timed_energy">Timed Energy</string>
+<string name="timed_energy_transfer">Timed Energy Transfer</string>
+
+<string name="lock">Lock</string>
+<string name="lock_tag">Lock Tag</string>
+
+<string name="energy_transfer">Energy Transfer</string>
+
+<string name="debug">Debug</string>
+<string name="tag_info">Tag Info</string>
+
+<string name="close">Close</string>
+
+    <string name="trasera">Rear</string>
+    <string name="frontal">Front</string>
+    <string name="galeria">Gallery</string>
+    <string name="capturar">Capture</string>
+    <string name="focal27">27mm Focal</string>
+    <string name="control_avanzado">Advanced Controls</string>
+    <string name="capturar_imagen">Capture Image</string>
+
+    <string name="debug_prefix">Debug:</string>
+    <string name="esperando_accion">Waiting for action...</string>
+    <string name="error_obtener_imagen">Error: Could not get the cropped image</string>
+    <string name="cancelado">Crop canceled</string>
+
+    <string name="abriendo_galeria">Opening gallery...</string>
+    <string name="imagen_galeria_ok">Image selected from gallery</string>
+    <string name="no_selecciono_imagen">No image selected</string>
+
+    <string name="capturando_foto">Capturing photo...</string>
+    <string name="foto_capturada">Photo captured, starting crop...</string>
+    <string name="error_capturar_foto">Error: Could not capture the photo</string>
+
+    <string name="permiso_camara_requerido">Camera permission is required to take photos.</string>
+    <string name="conceder_permiso">Grant permission</string>
+
+    <string name="selecciona_focal">Select Focal Length</string>
+    <string name="selecciona_iso">Select ISO</string>
+    <string name="selecciona_shutter_speed">Select Shutter Speed</string>
+    <string name="selecciona_resolucion">Select Resolution</string>
+
+    <string name="ajustes_prerender">Pre-Rendering Settings</string>
+    <string name="sombras">Shadows</string>
+    <string name="contraste">Contrast</string>
+    <string name="punto_blanco">White Point</string>
+    <string name="punto_negro">Black Point</string>
+    <string name="saturacion">Saturation</string>
+    <string name="detalle">Detail</string>
+    <string name="temperatura">Temperature</string>
+    <string name="tinte">Tint</string>
+
+    <string name="reduccion_ruido_temporal">Temporal Noise Reduction</string>
+    <string name="umbral_movimiento">Motion Threshold</string>
+    <string name="reduccion_ruido_espacial">Spatial Noise Reduction</string>
+    <string name="denoise_chroma">Chroma Denoise Strength</string>
+
+    <string name="config_video_info">Video Settings (Informational Only for Photos):</string>
+    <string name="video_codec">Video Codec</string>
+    <string name="color_space">Color Space</string>
+    <string name="bitrate_max">Max Bit Rate</string>
+    <string name="keyframe_interval">Keyframe Interval</string>
+    <string name="bit_depth">Bit Depth</string>
+    <string name="pixel_format">Pixel Format</string>
+
+    <string name="como_video">How do you want to get the video?</string>
+    <string name="grabar_video">Record Video</string>
+    <string name="select_galeria">Select from Gallery</string>
+
+    <string name="cargando">Loading</string>
+    <string name="actualizar">Refresh</string>
+    <string name="fotos">Photos</string>
+    <string name="videos">Videos</string>
+    <string name="timelapse">Time-lapse</string>
+    <string name="registros_analisis">Analysis Records</string>
+    <plurals name="registros_encontrados">
+        <item quantity="one">%d record found</item>
+        <item quantity="other">%d records found</item>
+    </plurals>
+    <string name="error">Error</string>
+    <string name="nfc_no_soportado">This device does not support NFC</string>
+    <string name="activa_nfc">Please enable NFC in Settings</string>
+    <string name="accion_seleccionada">Action selected</string>
+    <string name="timed_energy_prompt">Bring a tag close to start the energy transfer for %1$d seconds</string>
+    <string name="acercar_etiqueta_para_accion">Please bring a tag close to %1$s</string>
+    <string name="selecciona_accion">Select action</string>
+    <string name="no_accion_seleccionada">No action has been selected.</string>
+    <string name="leido_ndef">Read NDEF: %1$s</string>
+    <string name="error_leer_ndef">Could not read NDEF</string>
+    <string name="resultado_lectura">Read Result</string>
+    <string name="resultado_lectura_binaria">Binary Read Result</string>
+    <string name="escritura_ndef_ok">NDEF write successful</string>
+    <string name="escritura_ndef_fail">Failed to write NDEF</string>
+    <string name="escritura_binaria_ok">Binary write successful</string>
+    <string name="escritura_binaria_fail">Failed to write binary</string>
+    <string name="transferencia_enegia">Energy Transfer</string>
+    <string name="transferencia_energia_iniciada">Energy transfer started</string>
+    <string name="transferencia_energia_no_soportada">Energy transfer not supported</string>
+    <string name="accion_finalizada">Action finished</string>
+    <string name="energia_finalizada">Energy transfer has completed</string>
+    <string name="bloquear_etiqueta">Lock Tag</string>
+    <string name="bloqueo_irreversible">It’s irreversible</string>
+    <string name="bloqueo_no_disponible">The code is commented out</string>
+    <string name="enviar_config">Send Config</string>
+    <string name="config_enviada">Configuration sent to POC</string>
+    <string name="config_fallo">Failed to send configuration</string>
+    <string name="activar_modo">Activate Mode</string>
+    <string name="modo_activado">Mode activated: %1$s</string>
+    <string name="modo_fallo">Failed to activate mode</string>
+    <string name="info_etiqueta">Tag Information</string>
+    <string name="texto_prueba_ndef">Test NDEF text</string>
+    <string name="config_poc">POC Configuration</string>
+    <string name="modo_especial">Special mode</string>
+    <string name="leido_binario">Binary read: %1$s</string>
+    <string name="error_leer_binario">Could not read binary</string>
+    <string name="resultado_escritura_ndef">NDEF Write Result</string>
+    <string name="resultado_escritura_binaria">Binary Write Result</string>
+    <string name="iniciando_transferencia_energia">Starting energy transfer for %1$d seconds…</string>
+    <string name="transferencia_energia">Energy Transfer</string>
+    <string name="seleccionar_duracion">Select duration (seconds)</string>
+    <string name="disminuir">Decrease</string>
+    <string name="aumentar">Increase</string>
+    <string name="comenzar">Start</string>
+    <string name="cancelar">Cancel</string>
+
+    <string name="gain_label">Gain: %.2f EV</string>
+    <string name="sombras_label">Shadows: %.0f%%</string>
+    <string name="contraste_label">Contrast: %.0f%%</string>
+    <string name="punto_blanco_label">White Point: %.0f%%</string>
+    <string name="punto_negro_label">Black Point: %.0f%%</string>
+    <string name="saturacion_label">Saturation: %.2f</string>
+    <string name="detalle_label">Detail: %.0f%%</string>
+    <string name="temperatura_label">Temperature: %1$d K</string>
+    <string name="tint_label">Tint: %.0f%%</string>
+
+    <string name="reduccion_ruido_temporal_info">Temporal Noise Reduction: %1$s (Info, no direct control)</string>
+    <string name="umbral_movimiento_info">Motion Threshold: %1$s (Info, no direct control)</string>
+    <string name="reduccion_ruido_espacial_info">Spatial Noise Reduction: %1$s (Info, no direct control)</string>
+    <string name="fuerza_denoise_chroma_info">Chroma Denoise Strength: %.0f%% (Info, no direct control)</string>
+
+    <string name="video_codec_label">Video Codec: %1$s</string>
+    <string name="color_space_label">Color Space: %1$s</string>
+    <string name="max_bit_rate_label">Max Bit Rate: %1$d Mbps</string>
+    <string name="keyframe_interval_label">Keyframe Interval: %1$d</string>
+    <string name="bit_depth_label">Bit Depth: %1$d-bit</string>
+    <string name="pixel_format_label">Pixel Format: %1$s</string>
+    <string name="cd_imagen_a_procesar">Image to process</string>
+    <string name="volver">Back</string>
+    <string name="procesando_imagen">Processing image...</string>
+    <string name="ganancia_label">Gain: %1$.2f EV</string>
+    <string name="aplicar_ajustes">Apply adjustments</string>
+    <string name="imagen_original">Original image</string>
+    <string name="procesar_imagen_led_rojo">Process RED LED image</string>
+    <string name="detect_lab">Detect (L* Lab)</string>
+    <string name="detect_xyz">Detect (XYZ)</string>
+    <string name="detect_v_hsv">Detect (V HSV)</string>
+    <string name="detect_red_channel">Detect (Red channel)</string>
+    <string name="detect_red_pixels">Detect (Red pixels)</string>
+    <string name="detect_saturation">Detect (Saturation)</string>
+    <string name="detect_contrast">Detect (Contrast)</string>
+    <string name="detect_rms">Detect (RMS)</string>
+    <string name="detect_kmeans">Detect (K-means)</string>
+    <!-- %1$s = algorithm name (in English), %2$.2f = percentage -->
+    <string name="resultado_algoritmo">Result (%1$s): %2$.2f%%</string>
+    <string name="procesamiento_completo">Run full processing</string>
+
+    <string name="resultados_obtenidos">Obtained Results</string>
+    <string name="resultados_procesamiento">Processing Results</string>
+    <string name="no_resultados">No results found</string>
+
+    <!-- %1$s = algorithm name, %2$.2f = value -->
+    <string name="result_item_format">%1$s: %2$.2f%%</string>
+    <string name="ir_a_inicio">Go to Home</string>
+    <string name="cd_registro_imagen">Record image</string>
+    <string name="registro_id_format">Record #%1$d</string>
+    <string name="porcentaje_format">Percentage: %1$.2f%%</string>
+    <string name="saturacion_format">Saturation: %1$.2f</string>
+    <string name="contraste_format">Contrast: %1$.2f</string>
+    <string name="rms_format">RMS: %1$.2f</string>
+    <string name="rgb_lab_xyz_format">RGB: %1$.1f | LAB: %2$.1f | XYZ: %3$.1f</string>
+
+    <string name="cd_video_thumbnail">Video thumbnail</string>
+    <string name="cd_play_video">Play video</string>
+
+    <string name="video_analysis_id_format">Video Analysis #%1$d</string>
+    <string name="video_mode_format">Mode: %1$s</string>
+    <string name="video_frames_format">Frames: %1$d</string>
+
+    <string name="video_analysis_results">Analysis Results:</string>
+
+    <string name="video_lab_avg_format">L*ab Average: %1$.2f</string>
+    <string name="video_xyz_avg_format">XYZ Average: %1$.2f</string>
+    <string name="video_v_avg_format">V Average: %1$.2f</string>
+    <string name="video_red_avg_format">Red Average: %1$.2f</string>
+
+    <string name="video_filename_format">Video: %1$s</string>
+</resources>

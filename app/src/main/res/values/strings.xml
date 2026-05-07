@@ -1,0 +1,216 @@
+<resources>
+<string name="app_name">Eclicare2</string>
+<string name="btn_nfc">NFC</string>
+<string name="btn_imagen">Imagen</string>
+    <string name="btn_imagen_preconfig">Imagen Preconfiguradas</string>
+    <string name="btn_video">Video</string>
+<string name="btn_ultimos_registros">Últimos Registros</string>
+
+<string name="nfc_actions_title">Acciones NFC</string>
+<string name="read">Lectura</string>
+<string name="read_ndef">Leer NDEF</string>
+<string name="write">Escritura</string>
+<string name="write_ndef">Escribir NDEF</string>
+
+<string name="timed_energy">Energía Temporizada</string>
+<string name="timed_energy_transfer">Transferencia de Energía Temporizada</string>
+
+<string name="lock">Bloqueo</string>
+<string name="lock_tag">Bloquear Tag</string>
+
+<string name="energy_transfer">Transferencia de Energía</string>
+
+<string name="debug">Depuración</string>
+<string name="tag_info">Info de la Etiqueta</string>
+
+<string name="close">Cerrar</string>
+
+    <string name="trasera">Trasera</string>
+    <string name="frontal">Frontal</string>
+    <string name="galeria">Galeria</string>
+    <string name="capturar">Capturar</string>
+    <string name="focal27">Focal 27mm</string>
+    <string name="control_avanzado">Controles Avanzados</string>
+
+    <string name="capturar_imagen">Capturar Imagen</string>
+
+    <string name="debug_prefix">Debug:</string>
+    <string name="esperando_accion">Esperando acción...</string>
+    <string name="error_obtener_imagen">Error: No se pudo obtener la imagen recortada</string>
+    <string name="cancelado">Recorte cancelado</string>
+
+    <string name="abriendo_galeria">Abriendo galería...</string>
+    <string name="imagen_galeria_ok">Imagen seleccionada de galería</string>
+    <string name="no_selecciono_imagen">No se seleccionó imagen</string>
+
+    <string name="capturando_foto">Capturando foto...</string>
+    <string name="foto_capturada">Foto capturada, iniciando recorte...</string>
+    <string name="error_capturar_foto">Error: No se pudo capturar la foto</string>
+
+    <string name="permiso_camara_requerido">Necesito permiso de cámara para poder tomar fotos.</string>
+    <string name="conceder_permiso">Conceder permiso</string>
+
+    <string name="selecciona_focal">Selecciona Focal</string>
+    <string name="selecciona_iso">Selecciona ISO</string>
+    <string name="selecciona_shutter_speed">Selecciona Shutter Speed</string>
+    <string name="selecciona_resolucion">Selecciona Resolución</string>
+
+    <string name="ajustes_prerender">Ajustes de Pre-Renderizado</string>
+    <string name="sombras">Sombras</string>
+    <string name="contraste">Contraste</string>
+    <string name="punto_blanco">Punto Blanco</string>
+    <string name="punto_negro">Punto Negro</string>
+    <string name="saturacion">Saturación</string>
+    <string name="detalle">Detalle</string>
+    <string name="temperatura">Temperatura</string>
+    <string name="tinte">Tinte</string>
+
+    <string name="reduccion_ruido_temporal">Reducción de Ruido Temporal</string>
+    <string name="umbral_movimiento">Umbral de Movimiento</string>
+    <string name="reduccion_ruido_espacial">Reducción de Ruido Espacial</string>
+    <string name="denoise_chroma">Fuerza Denoise Chroma</string>
+
+    <string name="config_video_info">Configuración de Video (Sólo Informativo para Fotos):</string>
+    <string name="video_codec">Video Codec</string>
+    <string name="color_space">Color Space</string>
+    <string name="bitrate_max">Max Bit Rate</string>
+    <string name="keyframe_interval">Keyframe Interval</string>
+    <string name="bit_depth">Bit Depth</string>
+    <string name="pixel_format">Pixel Format</string>
+
+    <string name="como_video">¿Cómo quieres obtener el video?</string>
+    <string name="grabar_video">Grabar Video</string>
+    <string name="select_galeria">Seleccionar de Galería</string>
+
+    <string name="cargando">Cargando</string>
+    <string name="actualizar">Actualizar</string>
+    <string name="fotos">Fotos</string>
+    <string name="videos">Videos</string>
+    <string name="timelapse">Time-lapse</string>
+    <string name="registros_analisis">Registros de Análisis</string>
+    <plurals name="registros_encontrados">
+        <item quantity="one">%d registro encontrado</item>
+        <item quantity="other">%d registros encontrados</item>
+    </plurals>
+
+    <string name="error">Error</string>
+    <string name="nfc_no_soportado">Este dispositivo no soporta NFC</string>
+    <string name="activa_nfc">Por favor, activa NFC en Ajustes</string>
+    <string name="accion_seleccionada">Acción seleccionada</string>
+    <string name="timed_energy_prompt">Acerque una etiqueta para iniciar la transferencia de energía durante %1$d segundos</string>
+    <string name="acercar_etiqueta_para_accion">Por favor acerque una etiqueta para %1$s</string>
+    <string name="selecciona_accion">Seleccionar acción</string>
+    <string name="no_accion_seleccionada">No se ha seleccionado ninguna acción.</string>
+    <string name="leido_ndef">Leído NDEF: %1$s</string>
+    <string name="error_leer_ndef">No se pudo leer NDEF</string>
+    <string name="resultado_lectura">Resultado de Lectura</string>
+    <string name="resultado_lectura_binaria">Resultado de Lectura Binaria</string>
+    <string name="escritura_ndef_ok">Escritura NDEF exitosa</string>
+    <string name="escritura_ndef_fail">Fallo al escribir NDEF</string>
+    <string name="escritura_binaria_ok">Escritura binaria exitosa</string>
+    <string name="escritura_binaria_fail">Fallo al escribir binario</string>
+    <string name="transferencia_enegia">Transferencia de Energía</string>
+    <string name="transferencia_energia_iniciada">Transferencia de energía iniciada</string>
+    <string name="transferencia_energia_no_soportada">No se soporta transferencia de energía</string>
+    <string name="accion_finalizada">Acción finalizada</string>
+    <string name="energia_finalizada">La acción de energía ha finalizado</string>
+    <string name="bloquear_etiqueta">Bloquear Etiqueta</string>
+    <string name="bloqueo_irreversible">Es irreversible</string>
+    <string name="bloqueo_no_disponible">Esta comentado el código</string>
+    <string name="enviar_config">Enviar Config</string>
+    <string name="config_enviada">Enviada configuración al POC</string>
+    <string name="config_fallo">Fallo al enviar configuración</string>
+    <string name="activar_modo">Activar Modo</string>
+    <string name="modo_activado">Modo activado: %1$s</string>
+    <string name="modo_fallo">Fallo al activar modo</string>
+    <string name="info_etiqueta">Información de la Etiqueta</string>
+    <string name="texto_prueba_ndef">Texto NDEF de prueba</string>
+    <string name="config_poc">Configuración POC</string>
+    <string name="modo_especial">Modo especial</string>
+    <string name="leido_binario">Leído binario: %1$s</string>
+    <string name="error_leer_binario">No se pudo leer binario</string>
+    <string name="resultado_escritura_ndef">Resultado de Escritura NDEF</string>
+    <string name="resultado_escritura_binaria">Resultado de Escritura Binaria</string>
+    <string name="iniciando_transferencia_energia">Iniciando transferencia de energía durante %1$d segundos…</string>
+    <string name="transferencia_energia">Transferencia de Energía</string>
+    <string name="seleccionar_duracion">Selecciona la duración (segundos)</string>
+    <string name="disminuir">Disminuir</string>
+    <string name="aumentar">Aumentar</string>
+    <string name="comenzar">Comenzar</string>
+    <string name="cancelar">Cancelar</string>
+
+    <string name="gain_label">Gain: %.2f EV</string>
+    <string name="sombras_label">Sombras: %.0f%%</string>
+    <string name="contraste_label">Contraste: %.0f%%</string>
+    <string name="punto_blanco_label">Punto Blanco: %.0f%%</string>
+    <string name="punto_negro_label">Punto Negro: %.0f%%</string>
+    <string name="saturacion_label">Saturación: %.2f</string>
+    <string name="detalle_label">Detalle: %.0f%%</string>
+    <string name="temperatura_label">Temperatura: %1$d K</string>
+    <string name="tint_label">Tint: %.0f%%</string>
+
+    <string name="reduccion_ruido_temporal_info">Reducción de Ruido Temporal: %1$s (Info, no control directo)</string>
+    <string name="umbral_movimiento_info">Umbral de Movimiento: %1$s (Info, no control directo)</string>
+    <string name="reduccion_ruido_espacial_info">Reducción de Ruido Espacial: %1$s (Info, no control directo)</string>
+    <string name="fuerza_denoise_chroma_info">Fuerza Denoise Chroma: %.0f%% (Info, no control directo)</string>
+
+    <string name="video_codec_label">Video Codec: %1$s</string>
+    <string name="color_space_label">Color Space: %1$s</string>
+    <string name="max_bit_rate_label">Max Bit Rate: %1$d Mbps</string>
+    <string name="keyframe_interval_label">Keyframe Interval: %1$d</string>
+    <string name="bit_depth_label">Bit Depth: %1$d-bit</string>
+    <string name="pixel_format_label">Pixel Format: %1$s</string>
+
+    <string name="cd_imagen_a_procesar">Imagen a procesar</string>
+    <string name="volver">Volver</string>
+    <string name="procesando_imagen">Procesando imagen\n(puede tardar unos minutos)</string>
+    <string name="ganancia_label">Ganancia: %1$.2f EV</string>
+    <string name="aplicar_ajustes">Aplicar ajustes</string>
+    <string name="imagen_original">Imagen original</string>
+    <string name="procesar_imagen_led_rojo">Procesar imagen LED ROJO</string>
+    <string name="detect_lab">Detectar (L* Lab)</string>
+    <string name="detect_xyz">Detectar (XYZ)</string>
+    <string name="detect_v_hsv">Detectar (V HSV)</string>
+    <string name="detect_red_channel">Detectar (Canal rojo)</string>
+    <string name="detect_red_pixels">Detectar (Píxeles rojos)</string>
+    <string name="detect_saturation">Detectar (Saturación)</string>
+    <string name="detect_contrast">Detectar (Contraste)</string>
+    <string name="detect_rms">Detectar (RMS)</string>
+    <string name="detect_kmeans">Detectar (K-means)</string>
+    <!-- %1$s = nombre del algoritmo (en inglés), %2$.2f = porcentaje -->
+    <string name="resultado_algoritmo">Resultado (%1$s): %2$.2f%%</string>
+    <string name="procesamiento_completo">Realizar procesamiento completo</string>
+
+    <string name="resultados_obtenidos">Resultados Obtenidos</string>
+    <string name="resultados_procesamiento">Resultados del Procesamiento</string>
+    <string name="no_resultados">No se encontraron resultados</string>
+
+    <!-- %1$s = nombre algoritmo, %2$.2f = valor -->
+    <string name="result_item_format">%1$s: %2$.2f%%</string>
+    <string name="ir_a_inicio">Ir a inicio</string>
+
+    <string name="cd_registro_imagen">Imagen del registro</string>
+    <string name="registro_id_format">Registro #%1$d</string>
+    <string name="porcentaje_format">Porcentaje: %1$.2f%%</string>
+    <string name="saturacion_format">Saturación: %1$.2f</string>
+    <string name="contraste_format">Contraste: %1$.2f</string>
+    <string name="rms_format">RMS: %1$.2f</string>
+    <!-- RGB: XX | LAB: XX | XYZ: XX -->
+    <string name="rgb_lab_xyz_format">RGB: %1$.1f | LAB: %2$.1f | XYZ: %3$.1f</string>
+
+    <string name="cd_video_thumbnail">Miniatura de video</string>
+    <string name="cd_play_video">Reproducir video</string>
+
+    <string name="video_analysis_id_format">Análisis de Video #%1$d</string>
+    <string name="video_mode_format">Modo: %1$s</string>
+    <string name="video_frames_format">Frames: %1$d</string>
+
+    <string name="video_analysis_results">Resultados del Análisis:</string>
+
+    <string name="video_lab_avg_format">L*ab Promedio: %1$.2f</string>
+    <string name="video_xyz_avg_format">XYZ Promedio: %1$.2f</string>
+    <string name="video_v_avg_format">V Promedio: %1$.2f</string>
+    <string name="video_red_avg_format">Rojo Promedio: %1$.2f</string>
+
+    <string name="video_filename_format">Video: %1$s</string>
+</resources>
